@@ -1,7 +1,7 @@
 # Ethical AI Implementation Framework for Healthcare
 
-**Author:** Gopesh Aggarwal
-**Roll No:** 2301730158
+**Author:** Ujjwal Tripathi
+**Roll No:** 2301730143
 **Version:** 1.0
 
 ---
@@ -163,4 +163,4 @@ The `ethics_framework.py` module implements the scoring logic. The `app.py` Stre
 ---
 
 *Prepared as part of the Generative AI curriculum.*
-*Gopesh Aggarwal — Roll No 2301730158.*
+*Ujjwal Tripathi — Roll No 2301730143.*
