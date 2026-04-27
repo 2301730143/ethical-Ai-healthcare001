@@ -1,6 +1,6 @@
 """
 Case Studies - Real-world Healthcare AI Ethics Scenarios
-Author: Gopesh Aggarwal (2301730158)
+Author: Ujjwal Tripathi (2301730143)
 
 Description:
 A library of short case studies illustrating ethical issues in healthcare AI
